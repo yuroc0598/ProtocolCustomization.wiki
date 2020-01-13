@@ -24,4 +24,4 @@
 
 ## Slides
 
-""CustomPro"": [Securecomm, Orlando, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/securecomm.pptx)
+**CustomPro**: [Securecomm, Orlando, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/securecomm.pptx)
