@@ -13,7 +13,7 @@ In this project, we have proposed several approaches for automated customization
 
 In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic execution to identify desired code from the original program binaries, then leverage binary rewriting techniques to create a customized program binary that only contains the desired functionalities. 
 
-➡️**[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/CustomPro)**
+:arrow_right: **[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/CustomPro)**
 
 
 
