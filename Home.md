@@ -41,7 +41,11 @@ Publications and presentation slides related to the above-mentioned projects are
 
 # Contacts
 
-Yurong Chen, a graduating PhD student at GWU.
+Yurong Chen
+
+Tian Lan
+
+Guru Venkataramani
 
 
 
