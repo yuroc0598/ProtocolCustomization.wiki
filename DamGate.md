@@ -7,10 +7,10 @@
 
 ## Publications
 
-[CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/customPro.pdf)
+[DamGate: dynamic adaptive multi-feature gating in program binaries](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/DamGate.pdf)
 
->Chen, Yurong, Tian Lan, and Guru Venkataramani. "CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis." International Conference on Security and Privacy in Communication Systems. Springer, Cham, 2019.
+>Chen, Yurong, Tian Lan, and Guru Venkataramani. "DamGate: dynamic adaptive multi-feature gating in program binaries." Proceedings of the 2017 Workshop on Forming an Ecosystem Around Software Transformation. ACM, 2017.
 
 ## Slides
 
-[CustomPro, Securecomm, Orlando, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/securecomm.pptx)
+[ACM CCS FEAST, Dallas, 2017](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/damgate.pptx)
