@@ -13,6 +13,8 @@
 
 **Best Paper Award** :star: :sparkles:
 
+![BPA](https://imgur.com/635Uh8T)
+
 >Chen, Yurong, et al. "TOSS: Tailoring online server systems through binary feature customization." Proceedings of the 2018 Workshop on Forming an Ecosystem Around Software Transformation. ACM, 2018.
 
 ## Slides
