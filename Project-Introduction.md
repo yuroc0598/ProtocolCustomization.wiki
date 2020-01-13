@@ -8,4 +8,4 @@ In order to manage the program features after the *debloating*, we propose anoth
 
 Also, we have designed a stateful protocol fuzzer that aims to efficiently locate the vulnerabilities residing deep in the stateful protocols.
 
-Publications and presentation slides related to the above-mentioned projects are [here](http://github.com).
+Publications and presentation slides related to the above-mentioned projects are [here](https://github.com/yuroc5390/ProtocolCustomization/tree/master/Publications%26Slides).
