@@ -7,3 +7,5 @@ In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic exe
 In order to manage the program features after the *debloating*, we propose another binary customization framework, DamGate, to guard the program feature execution on the fly.
 
 Also, we have designed a stateful protocol fuzzer that aims to efficiently locate the vulnerabilities residing deep in the stateful protocols.
+
+Publications and presentation slides related to the above-mentioned projects are [here](http://github.com).
