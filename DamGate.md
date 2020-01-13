@@ -13,5 +13,4 @@
 
 ## Slides
 
-**DamGate: dynamic adaptive multi-feature gating in program binaries**
-[ACM CCS FEAST, Dallas, 2017](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/damgate.pptx)
+**DamGate: dynamic adaptive multi-feature gating in program binaries**:  [ACM CCS FEAST, Dallas, 2017](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/damgate.pptx)
