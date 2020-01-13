@@ -13,7 +13,7 @@ In this project, we have proposed several approaches for automated customization
 
 In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic execution to identify desired code from the original program binaries, then leverage binary rewriting techniques to create a customized program binary that only contains the desired functionalities. 
 
-➡️ :**[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/CustomPro)**
+➡️**[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/CustomPro)**
 
 
 
@@ -23,7 +23,7 @@ In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic exe
 In order to manage the program features after the *debloating*, we propose another binary customization framework, DamGate, to guard the program feature execution on the fly.
 
 
-****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/DamGate)****
+➡️****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/DamGate)****
 
 
 
@@ -32,7 +32,7 @@ In order to manage the program features after the *debloating*, we propose anoth
 Also, we have designed a stateful protocol fuzzer that aims to efficiently locate the vulnerabilities residing deep in the stateful protocols.
 
 
-****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/yFuzz)****
+➡️****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/yFuzz)****
 
 
 # Publications and slides
