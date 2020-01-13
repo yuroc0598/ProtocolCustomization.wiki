@@ -9,7 +9,7 @@
 
 [DamGate: dynamic adaptive multi-feature gating in program binaries](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/DamGate.pdf)
 
->Chen, Yurong, Tian Lan, and Guru Venkataramani. "DamGate: dynamic adaptive multi-feature gating in program binaries." Proceedings of the 2017 Workshop on Forming an Ecosystem Around Software Transformation. ACM, 2017.
+>Chen, Y., Lan, T. and Venkataramani, G., 2017, November. DamGate: dynamic adaptive multi-feature gating in program binaries. In Proceedings of the 2017 Workshop on Forming an Ecosystem Around Software Transformation (pp. 23-29). ACM.
 
 ## Slides
 
