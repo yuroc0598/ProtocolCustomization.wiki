@@ -1,1 +1,1 @@
-All rights reserved.
+Project homepage for protocol customization
