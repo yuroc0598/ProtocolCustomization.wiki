@@ -1,1 +1,1 @@
-This is a customized footer
+All rights reserved.
