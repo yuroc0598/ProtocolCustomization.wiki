@@ -32,7 +32,7 @@ In order to manage the program features after the *debloating*, we propose anoth
 Also, we have designed a stateful protocol fuzzer that aims to efficiently locate the vulnerabilities residing deep in the stateful protocols.
 
 
-****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/CustomPro)****
+****[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/yFuzz)****
 
 
 # Publications and slides
