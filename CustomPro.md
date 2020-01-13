@@ -13,7 +13,7 @@
 
 **Best Paper Award** :star: :sparkles:
 <p align="center">
-  <img src="https://imgur.com/2LuUAmI"/>
+  <img src="https://i.imgur.com/2LuUAmI.png?1"/>
   <br/>
 </p>
 
