@@ -9,7 +9,7 @@
 
 [Exploring Effective Fuzzing Strategies to Analyze Communication Protocols](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/explorefuzzing.pdf)
 
->Chen, Yurong, Tian Lan, and Guru Venkataramani. "Exploring Effective Fuzzing Strategies to Analyze Communication Protocols." Proceedings of the 3rd ACM Workshop on Forming an Ecosystem Around Software Transformation. 2019.
+>Chen, Y., Lan, T. and Venkataramani, G., 2019, November. Exploring Effective Fuzzing Strategies to Analyze Communication Protocols. In Proceedings of the 3rd ACM Workshop on Forming an Ecosystem Around Software Transformation (pp. 17-23).
 
 [yFuzz: a yield-driven progressive fuzzer for stateful communication protocols](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/yfuzz.pdf)
 
