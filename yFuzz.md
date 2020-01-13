@@ -17,4 +17,4 @@
 
 1. Exploring Effective Fuzzing Strategies to Analyze Communication Protocols:  [ACM CCS FEAST, Toronto, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/exploringFuzz.pptx)
 
-2. yFuzz: a yield-driven progressive fuzzer for stateful communication protocols
+2. yFuzz: a yield-driven progressive fuzzer for stateful communication protocols: [under review](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/yfuzz.pptx)
