@@ -12,7 +12,7 @@ In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic exe
 
 **How to use**
 
-**Publication and presentation**
+
 
 
 # DamGate
@@ -22,7 +22,7 @@ In order to manage the program features after the *debloating*, we propose anoth
 
 **How to use**
 
-**Publication and presentation**
+
 
 # yFuzz
 
@@ -30,8 +30,6 @@ Also, we have designed a stateful protocol fuzzer that aims to efficiently locat
 
 
 **How to use**
-
-**Publication and presentation**
 
 
 # Publications and slides
