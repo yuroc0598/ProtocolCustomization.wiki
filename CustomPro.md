@@ -9,7 +9,7 @@
 
 [TOSS: Tailoring online server systems through binary feature customization](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/TOSS.pdf)
 
->Chen, Yurong, et al. "TOSS: Tailoring online server systems through binary feature customization." Proceedings of the 2018 Workshop on Forming an Ecosystem Around Software Transformation. ACM, 2018.
+>Chen, Y., Sun, S., Lan, T. and Venkataramani, G., 2018, October. TOSS: Tailoring online server systems through binary feature customization. In Proceedings of the 2018 Workshop on Forming an Ecosystem Around Software Transformation (pp. 1-7). ACM.
 
 
 [CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/customPro.pdf) 
@@ -20,7 +20,7 @@
   <br/>
 </p>
 
->Chen, Yurong, et al. "TOSS: Tailoring online server systems through binary feature customization." Proceedings of the 2018 Workshop on Forming an Ecosystem Around Software Transformation. ACM, 2018.
+>Chen, Y., Lan, T. and Venkataramani, G., 2019, October. CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis. In International Conference on Security and Privacy in Communication Systems (pp. 67-85). Springer, Cham.
 
 ## Slides
 
