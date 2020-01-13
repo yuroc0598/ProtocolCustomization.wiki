@@ -41,7 +41,7 @@ Publications and presentation slides related to the above-mentioned projects are
 
 # Contacts
 
-Yurong Chen, yurongchen9527@gmail.com
+[Yurong Chen](https://scholar.google.com/citations?user=6NkpBWUAAAAJ&hl=en&authuser=1), yurongchen9527@gmail.com
 
 [Tian Lan](https://www2.seas.gwu.edu/~tlan/), tlan@gwu.edu
 
