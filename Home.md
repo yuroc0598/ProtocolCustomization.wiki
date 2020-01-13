@@ -43,9 +43,9 @@ Publications and presentation slides related to the above-mentioned projects are
 
 Yurong Chen, yurongchen9527@gmail.com
 
-Tian Lan, tlan@gwu.edu
+[Tian Lan](https://www2.seas.gwu.edu/~tlan/), tlan@gwu.edu
 
-Guru Venkataramani, guruv@gwu.edu
+[Guru Venkataramani](https://www2.seas.gwu.edu/~guruv/), guruv@gwu.edu
 
 
 
