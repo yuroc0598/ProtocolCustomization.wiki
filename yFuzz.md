@@ -7,10 +7,10 @@
 
 ## Publications
 
-[CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/customPro.pdf)
+[Exploring Effective Fuzzing Strategies to Analyze Communication Protocols](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/explorefuzzing.pdf)
 
->Chen, Yurong, Tian Lan, and Guru Venkataramani. "CustomPro: Network Protocol Customization Through Cross-Host Feature Analysis." International Conference on Security and Privacy in Communication Systems. Springer, Cham, 2019.
+>Chen, Yurong, Tian Lan, and Guru Venkataramani. "Exploring Effective Fuzzing Strategies to Analyze Communication Protocols." Proceedings of the 3rd ACM Workshop on Forming an Ecosystem Around Software Transformation. 2019.
 
 ## Slides
 
-[CustomPro, Securecomm, Orlando, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/securecomm.pptx)
+[ACM CCS FEAST, Toronto, 2019](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/slides/exploringFuzz.pptx)
