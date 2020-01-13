@@ -41,11 +41,11 @@ Publications and presentation slides related to the above-mentioned projects are
 
 # Contacts
 
-Yurong Chen
+Yurong Chen, yurongchen9527@gmail.com
 
-Tian Lan
+Tian Lan, tlan@gwu.edu
 
-Guru Venkataramani
+Guru Venkataramani, guruv@gwu.edu
 
 
 
