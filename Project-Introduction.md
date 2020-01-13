@@ -10,11 +10,11 @@ In this project, we have proposed several approaches for automated customization
 
 In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic execution to identify desired code from the original program binaries, then leverage binary rewriting techniques to create a customized program binary that only contains the desired functionalities. 
 
-# CustomPro
+# DamGate
 
 In order to manage the program features after the *debloating*, we propose another binary customization framework, DamGate, to guard the program feature execution on the fly.
 
-# CustomPro
+# yFuzz
 
 Also, we have designed a stateful protocol fuzzer that aims to efficiently locate the vulnerabilities residing deep in the stateful protocols.
 
