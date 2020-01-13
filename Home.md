@@ -1,4 +1,4 @@
-Welcome to the ProtocolCustomization wiki!
+# Welcome to the Protocol Customization wiki!
 
 
 # Motivation of this project
