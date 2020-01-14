@@ -7,6 +7,12 @@
 
 The source code of yFuzz is :arrow_right: [here](https://github.com/yuroc5390/ProtocolCustomization/tree/master/yFuzz)
 
+### Quick start
+
+### Terms explained
+
+### Fine tune your parameters
+
 ## Publications
 
 [Exploring Effective Fuzzing Strategies to Analyze Communication Protocols](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/explorefuzzing.pdf)
