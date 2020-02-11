@@ -20,6 +20,14 @@ Steps:
 
 ### Terms explained
 
+Here are some of the configuration variables that you can change based on your own understanding/needs of the testing protocol in "config.h":
+
+
+- PROCEED_COE
+- MIN_CYCLE_TO_PROCEED
+- MAX_CYCLE_TO_REGRESS
+- Q_MAX_PATHS
+
 ### Fine tune your parameters
 
 ## Publications
