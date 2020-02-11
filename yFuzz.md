@@ -16,7 +16,10 @@ Steps:
 - Get to know AFL!
 - Inserting __AFL_init() into the testing program, at the locations you want the program to fork.
 - Compile the testing program using the afl-clang-fast in yFuzz
-- Run!
+- Run:
+```shell
+$ ./afl-fuzz -i testcase_dir -o findings_dir -m mem_limit /path/to/program @@
+```
 
 ### Terms explained
 
