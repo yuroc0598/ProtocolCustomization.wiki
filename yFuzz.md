@@ -22,13 +22,11 @@ Steps:
 
 Here are some of the configuration variables that you can change based on your own understanding/needs of the testing protocol in "config.h":
 
+- *MIN_CYCLE_TO_PROCEED* : the minimum number of cycles finished before the fuzzing state can change
+- *MAX_CYCLE_TO_REGRESS* : the maximum number of cycles that current fuzzing state can have, if this number is reached, the change of fuzzing state is enforced.
+- *Q_MAX_PATHS* : the maximum number of paths that the current fuzzing queue is allowed to have, this is used to prevent the fuzzing state is trapped.
 
-- *PROCEED_COE*
-- *MIN_CYCLE_TO_PROCEED*
-- *MAX_CYCLE_TO_REGRESS*
-- *Q_MAX_PATHS*
-
-### Fine tune your parameters
+Here *cycle* means a fuzzing cycle from the first entry of the fuzzing queue to the end of the queue.
 
 ## Publications
 
