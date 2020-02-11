@@ -26,7 +26,7 @@ Here are some of the configuration variables that you can change based on your o
 - *MAX_CYCLE_TO_REGRESS* : the maximum number of cycles that current fuzzing state can have, if this number is reached, the change of fuzzing state is enforced.
 - *Q_MAX_PATHS* : the maximum number of paths that the current fuzzing queue is allowed to have, this is used to prevent the fuzzing state is trapped.
 
-Here *cycle* means a fuzzing cycle from the first entry of the fuzzing queue to the end of the queue.
+Here *cycle* means a fuzzing cycle from the first entry of the fuzzing queue to the end of the queue. These parameters can be configured to better suit the needs of specific testing protocols and achieve faster fuzzing. Try it out!
 
 ## Publications
 
