@@ -18,13 +18,12 @@ In CustomPro, We adopt whole system emulation, dynamic tainting and symbolic exe
 
 
 
-# DamGate
+[//]: <> (# DamGate)
 
-# In order to manage the program features after the *debloating*, we propose another binary customization 
-# framework, DamGate, to guard the program feature execution on the fly.
+[//]: <> (In order to manage the program features after the *debloating*, we propose another binary customization framework, DamGate, to guard the program feature execution on the fly.)
 
 
-# **[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/DamGate)**
+[//]: <> (**[Go to page](https://github.com/yuroc5390/ProtocolCustomization/wiki/DamGate)**)
 
 
 
