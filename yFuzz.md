@@ -9,6 +9,15 @@ The source code of yFuzz is :arrow_right: [here](https://github.com/yuroc5390/Pr
 
 ### Quick start
 
+Please refer to the guidance of AFL [here](https://github.com/google/AFL), before setting up yFuzz.
+
+Steps:
+
+- Get to know AFL!
+- Inserting __AFL_init() into the testing program, at the locations you want the program to fork.
+- Compile the testing program using the afl-clang-fast in yFuzz
+- Run!
+
 ### Terms explained
 
 ### Fine tune your parameters
