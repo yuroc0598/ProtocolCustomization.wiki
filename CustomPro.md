@@ -5,6 +5,10 @@
 
 ## How to use
 
+### Prerequisite
+
+Please check out [TEMU](http://bitblaze.cs.berkeley.edu/release/temu-1.0/howto.html) before setting up CustomPro.
+
 ## Publications
 
 [TOSS: Tailoring online server systems through binary feature customization](https://github.com/yuroc5390/ProtocolCustomization/blob/master/Publications%26Slides/Publications/TOSS.pdf)
